@@ -1,8 +1,0 @@
-L1-esc-t: A\tB
-L2-real-tab: C	D
-L3-double-bs-n: E\\nF
-L4-single-bs-n: G\nH
-L5-double-bs-t: I\\tJ
-L6-double-bs-033: K\\033L
-L7-single-bs-033: M\033N
-L8-double-bs-x: O\\x41P
