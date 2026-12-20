@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# Tool artifacts
+dhConsole.json
+reports/
+*.log
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
